@@ -220,6 +220,7 @@
 - [rust](#rust)
 - [sass](#sass)
 - [scala](#scala)
+- [science](#science)
 - [scikit-learn](#scikit-learn)
 - [security](#security)
 - [security-tools](#security-tools)
@@ -3120,6 +3121,10 @@
 ## scala 
 
 - [kaitai-io/kaitai_struct_compiler](https://github.com/kaitai-io/kaitai_struct_compiler) - Kaitai Struct: compiler to translate .ksy =&gt; .cpp / .cs / .dot / .go / .java / .js / .lua / .nim / .php / .pm / .py / .rb / .rs
+
+## science 
+
+- [sympy/sympy](https://github.com/sympy/sympy) - A computer algebra system written in pure Python
 
 ## scikit-learn 
 
